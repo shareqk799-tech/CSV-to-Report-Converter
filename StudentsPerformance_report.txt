@@ -1,0 +1,48 @@
+============================================================
+CSV TO REPORT CONVERTER — SUMMARY REPORT
+============================================================
+Source file   : StudentsPerformance.csv
+Generated on  : 2026-07-20 19:20:25
+Total rows    : 1000
+Columns used  : gender, parental level of education, lunch, math score, reading score, writing score
+------------------------------------------------------------
+
+Column: gender  (text)
+    Count         : 1000
+    Unique values : 2
+    Most common   : female (518 occurrences)
+
+Column: parental level of education  (text)
+    Count         : 1000
+    Unique values : 6
+    Most common   : some college (226 occurrences)
+
+Column: lunch  (text)
+    Count         : 1000
+    Unique values : 2
+    Most common   : standard (645 occurrences)
+
+Column: math score  (numeric)
+    Count   : 1000
+    Minimum : 0.0
+    Maximum : 100.0
+    Average : 66.09
+    Total   : 66089.0
+
+Column: reading score  (numeric)
+    Count   : 1000
+    Minimum : 17.0
+    Maximum : 100.0
+    Average : 69.17
+    Total   : 69169.0
+
+Column: writing score  (numeric)
+    Count   : 1000
+    Minimum : 10.0
+    Maximum : 100.0
+    Average : 68.05
+    Total   : 68054.0
+
+============================================================
+End of report
+============================================================
